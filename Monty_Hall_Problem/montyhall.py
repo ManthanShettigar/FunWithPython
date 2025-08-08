@@ -1,5 +1,5 @@
 import random
-from random import seed, randint
+from random import seed, randint 
 import numpy
 
 def game(winningdoor, selecteddoor, change=False):
