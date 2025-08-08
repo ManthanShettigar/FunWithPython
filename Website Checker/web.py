@@ -6,4 +6,4 @@ try:
     if request.status_code == 200:
         print('Web site exists')
 except:
-    print("Website does not exists")
+    print("Website does not exists, enter the correct url")
